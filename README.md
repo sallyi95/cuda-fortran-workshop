@@ -19,3 +19,5 @@ Hands-on workshop on GPU acceleration using CUDA Fortran for scientific computin
 
 ## Author
 Sally Issa
+# cuda-fortran-workshop
+Hands-on CUDA Fortran workshop for GPU acceleration in scientific computing
